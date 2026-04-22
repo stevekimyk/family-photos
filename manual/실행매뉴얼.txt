@@ -1,0 +1,23 @@
+터미널에서 cd  D:\Workspace_CoWork\family-photos 으로 가서
+
+npm run dev 실행시키고 (서버문을 열어주는 행위,서버가동)
+
+브라우저에서 http://localhost:3000 실행해서 잘 뜨면 성공
+
+
+서버를 죽이려면
+
+    터미널에서 직접 종료
+      - 서버가 실행 중인 터미널에서 Ctrl + C
+
+      포트로 프로세스 찾아 종료 (포트 3000 기준)
+      # 포트 사용 중인 PID 확인
+      netstat -ano | findstr :3000
+
+      # PID로 프로세스 종료
+      taskkill /PID <PID번호> /F
+
+      또는 한 번에
+      npx kill-port 3000
+
+
